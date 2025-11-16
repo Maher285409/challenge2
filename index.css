@@ -1,0 +1,84 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(47, 88%, 63%);
+  height: 100vh;
+  font-family: "Figtree", sans-serif;
+}
+
+.inbox {
+  height: 400px;
+  width: 300px;
+  background-color: hsl(0, 0%, 100%);
+  align-items: flex-start;
+  border-radius: 10px;
+  border-right: 8px solid hsl(0, 0%, 7%);
+  border-bottom: 8px solid hsl(0, 0%, 7%);
+  border-top: 2px solid hsl(0, 0%, 7%);
+  border-left: 2px solid hsl(0, 0%, 7%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+
+  .inboximage {
+    height: auto;
+    width: 100%;
+    border-radius: 10px;
+    align-self: center;
+  }
+
+  .button {
+    height: 30px;
+    width: 50px;
+    background: hsl(47, 88%, 63%);
+    border-radius: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h2 {
+      font-size: 10px;
+      font-weight: 800;
+    }
+  }
+
+  p {
+    font-size: 12px;
+    font-weight: 500;
+    color: hsl(0, 0%, 7%);
+  }
+
+  h1 {
+    font-size: 18px;
+    font-weight: 800;
+  }
+
+  p1 {
+    color: hsl(0, 0%, 42%);
+    font-size: 14px;
+  }
+  .footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    h3 {
+        font-size: 14px;
+        font-weight: 800;
+    }
+    
+
+  img {
+    height: 30px;
+    width: 30px;
+  }
+  }
+}
